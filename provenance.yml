@@ -173,6 +173,9 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/agntcy-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -210,6 +213,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -278,6 +284,9 @@ artifacts:
   kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/agntcy-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -296,10 +305,12 @@ artifacts:
   mcp/agntcy-tool-crosswalk.yml:
     method: derived
     evidence: declared in the artifact
+  open-source/agntcy-open-source.yml:
+    method: unknown
+    evidence: no authorship recorded
   openapi/_original/agntcy-acp-openapi.json:
     method: harvested
-    evidence: the same operations as https://raw.githubusercontent.com/agntcy/acp-spec/HEAD/openapi.json
-      (sha256 e078880df681, fetched 2026-10-04)
+    evidence: declared in the artifact
   openapi/_original/agntcy-identity-node-openapi.yaml:
     method: harvested
     evidence: declared in the artifact
@@ -308,8 +319,7 @@ artifacts:
     evidence: declared in the artifact
   openapi/_original/agntcy-oasf-schema-swagger.json:
     method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+    evidence: declared in the artifact
   openapi/agntcy-agents-api-openapi.yml:
     method: harvested
     evidence: declared in the artifact
